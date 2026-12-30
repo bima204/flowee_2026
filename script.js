@@ -16,8 +16,8 @@ const passInput = document.getElementById('pass-input');
 // --- 3. LOGIKA PASSWORD ---
 function checkPassword() {
     const input = passInput.value.trim();
-    // Password default: happy birthday flowee (ubah sesuai keinginan)
-    if (input.toLowerCase() === "happy birthday flowee") {
+    // Password default: abun sayang flowee
+    if (input.toLowerCase() === "abun sayang flowee") {
         document.getElementById('password-screen').style.opacity = '0';
         setTimeout(() => {
             document.getElementById('password-screen').style.display = 'none';
