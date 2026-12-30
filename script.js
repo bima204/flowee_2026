@@ -59,25 +59,7 @@ function closeLetter() {
     }, 1000);
 }
 
-// --- 5. LOGIKA VIDEO PLAYER (LOCAL FILE) ---
-function playVideo() {
-    videoModal.style.display = 'flex';
-    videoPlayer.play().catch(() => {});
-    if (music) {
-        music.pause();
-    }
-}
-
-function closeVideo() {
-    videoModal.style.display = 'none';
-    videoPlayer.pause();
-    videoPlayer.currentTime = 0;
-    if (music) {
-        music.play().catch(() => {});
-    }
-}
-
-// --- 6. DATABASE CERITA (30 FOTO) ---
+// --- 5. DATABASE CERITA (30 FOTO) ---
 const photoCaptions = {
     'IMG_3065.JPG': 'gatau pokoknya ini cantikkk kebangetennn eheee, baju kuning love-love nya lucu bangett sihh cayanggg lopp.',
     'IMG_3163.jpg': 'idi idiiiiii awww lucunaaaaaaa cewe ciapaciiii, bunganya aja kalah manis liat sayanggg ehe.',
@@ -91,36 +73,24 @@ const photoCaptions = {
     'IMG_4247.JPG': 'tuhhh liat sambelnya aja bentuk love, senyumnya sayang langsung berbinar gituuu lucunaaaa.',
     'IMG_4256.JPG': 'look at our eyes wkwkw, senyum sipit andalan kita berdua, bahagia bangettt asliii kalau udah sama sayang.',
     'IMG_5169.JPG': 'ini kita paling rusuh tapi paling gemes wkwkwk, boneka husky nya aja ikutan senyum liat kitaaa, lopuuuu sayanggg.',
-    'foto1.jpg': 'Cerita untuk foto 1 — tulis kenangan di balik foto ini.',
-    'foto2.jpg': 'Cerita untuk foto 2 — tulis kenangan di balik foto ini.',
-    'foto3.jpg': 'Cerita untuk foto 3 — tulis kenangan di balik foto ini.',
-    'foto4.jpg': 'Cerita untuk foto 4 — tulis kenangan di balik foto ini.',
-    'foto5.jpg': 'Cerita untuk foto 5 — tulis kenangan di balik foto ini.',
-    'foto6.jpg': 'Cerita untuk foto 6 — tulis kenangan di balik foto ini.',
-    'foto7.jpg': 'Cerita untuk foto 7 — tulis kenangan di balik foto ini.',
-    'foto8.jpg': 'Cerita untuk foto 8 — tulis kenangan di balik foto ini.',
-    'foto9.jpg': 'Cerita untuk foto 9 — tulis kenangan di balik foto ini.',
-    'foto10.jpg': 'Cerita untuk foto 10 — tulis kenangan di balik foto ini.',
-    'foto11.jpg': 'Cerita untuk foto 11 — tulis kenangan di balik foto ini.',
-    'foto12.jpg': 'Cerita untuk foto 12 — tulis kenangan di balik foto ini.',
-    'foto13.jpg': 'Cerita untuk foto 13 — tulis kenangan di balik foto ini.',
-    'foto14.jpg': 'Cerita untuk foto 14 — tulis kenangan di balik foto ini.',
-    'foto15.jpg': 'Cerita untuk foto 15 — tulis kenangan di balik foto ini.',
-    'foto16.jpg': 'Cerita untuk foto 16 — tulis kenangan di balik foto ini.',
-    'foto17.jpg': 'Cerita untuk foto 17 — tulis kenangan di balik foto ini.',
-    'foto18.jpg': 'Cerita untuk foto 18 — tulis kenangan di balik foto ini.',
-    'foto19.jpg': 'Cerita untuk foto 19 — tulis kenangan di balik foto ini.',
-    'foto20.jpg': 'Cerita untuk foto 20 — tulis kenangan di balik foto ini.',
-    'foto21.jpg': 'Cerita untuk foto 21 — tulis kenangan di balik foto ini.',
-    'foto22.jpg': 'Cerita untuk foto 22 — tulis kenangan di balik foto ini.',
-    'foto23.jpg': 'Cerita untuk foto 23 — tulis kenangan di balik foto ini.',
-    'foto24.jpg': 'Cerita untuk foto 24 — tulis kenangan di balik foto ini.',
-    'foto25.jpg': 'Cerita untuk foto 25 — tulis kenangan di balik foto ini.',
-    'foto26.jpg': 'Cerita untuk foto 26 — tulis kenangan di balik foto ini.',
-    'foto27.jpg': 'Cerita untuk foto 27 — tulis kenangan di balik foto ini.',
-    'foto28.jpg': 'Cerita untuk foto 28 — tulis kenangan di balik foto ini.',
-    'foto29.jpg': 'Cerita untuk foto 29 — tulis kenangan di balik foto ini.',
-    'foto30.jpg': 'Cerita untuk foto 30 — tulis kenangan di balik foto ini.',
+    'foto1.jpg': 'momen gantengnya author lagi pegang mic wkwkw, grogi dikit gapapa yang penting keren ehe.',
+    'foto2.jpg': 'anggun bangettt sih sayang pakai kebaya pink gini, cantiknya bikin pangling asliii lopp.',
+    'foto3.jpg': 'senyum manis sayang di hari spesial, selalu bikin adem hati yang liat mweheh.',
+    'foto4.jpg': 'foto bareng lagi nii, kompak bangettt sih kita berdua eheee.',
+    'foto5.jpg': 'jalan pagi yang sejuk dan langit cerah, tapi tetep yang paling bikin adem ya ngeliatin sayang wkwk.',
+    'foto6.jpg': 'tuhhh liat bunga di belakang aja malu lihat sayang lhooooo, canciii kebangetennn.',
+    'foto7.jpg': 'cahaya pagi kena wajah cantiknya sayang, bersinar bangettt lope uuu.',
+    'foto8.jpg': 'pose santai tapi tetep kece maksimal nih cayanggg ehe.',
+    'foto9.jpg': 'senyum tipis aja udah bikin salting, gimana senyum lebar cobaaa wkwkw.',
+    'foto10.jpg': 'momen seru yang selalu pengen diulang lagi bareng sayang.',
+    'foto14.jpg': 'canci bangettt asli dah, potret favorit yang selalu bikin senyum sendiri.',
+    'foto15.jpg': 'salah satu hari paling hangat dan penuh tawa bareng sayang.',
+    'foto16.jpg': 'lucunaaaa cewe siapa sihh ini gemes bangettt huhuu.',
+    'foto17.jpg': 'setiap detik bareng sayang selalu jadi kenangan yang paling berharga.',
+    'foto18.jpg': 'jalan-jalan santai menikmati hari bareng orang tersayang ehe.',
+    'foto19.jpg': 'ekspresi ceria yang selalu bikin hari jadi lebih cerah.',
+    'foto20.jpg': 'momen sederhana yang justru paling nempel di hati lopp.',
+    'foto21.jpg': 'dan yang ini selalu bikin aku bersyukur bisa terus bareng sayang sampai sekarang.'
 };
 
 // --- 7. EVENT LISTENER FOTO ---
