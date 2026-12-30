@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Flowee</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;400;600&family=Sacramento&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="bg-music" loop>
+        <source src="lagu-birthday.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="password-screen">
+        <div class="pass-title">FLOWEE</div>
+        <div class="pass-sub">.happy birthday.</div>
+
+        <div class="pass-label">masukkan kata kuncinya di sini yah</div>
+
+        <input type="text" id="pass-input" class="pass-input" placeholder="hayoo apaaa...">
+        <button class="btn-submit" onclick="checkPassword()">MASUK</button>
+    </div>
+
+    <div id="letter-screen">
+        <div class="letter-paper">
+            <div class="letter-header">
+                Selamat Ulang Tahun, Flowee
+            </div>
+
+            <div class="letter-scroll-area">
+"Hai, Flowee.
+
+Selamat ulang tahun! Hari ini adalah hari spesial yang merayakan kehadiranmu di dunia—setiap tawa, langkah, dan cerita yang sudah kamu lewati sampai detik ini.
+
+Terima kasih sudah selalu menjadi dirimu yang hangat, kuat, dan penuh warna. Semoga di usia yang baru ini, segala hal baik selalu mendekat, setiap doa menemukan jalannya, dan kebahagiaan selalu menyertai langkahmu ke depan.
+
+(Tulis surat lengkap atau ucapan spesialmu di sini ya!)"
+            </div>
+
+            <div class="letter-footer">
+                <button class="btn-next-chapter" onclick="closeLetter()">Lanjut ke Chapter -&gt;</button>
+            </div>
+        </div>
+    </div>
+
+    <main id="main-content" style="display: none;">
+        <div class="hero-header">
+            <h1 class="hero-title" data-aos="zoom-in">
+                Birthday Flowee
+            </h1>
+
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="300">
+                The Story &amp; Memories
+            </p>
+
+            <div class="hero-divider" data-aos="fade-down" data-aos-delay="500"></div>
+        </div>
+
+        <section class="bg-cream">
+            <div class="content-wrapper">
+                <div class="chapter-num" data-aos="fade-down">Bab Satu</div>
+                <h2 class="chapter-title" data-aos="fade-up">Chapter One</h2>
+                <p class="desc" data-aos="fade-up">"Momen-momen awal yang selalu hangat untuk diingat."</p>
+                <div class="photo-collage" data-aos="zoom-in">
+                    <div class="photo-item clickable-photo"><img src="galeri/foto1.jpg" alt="Foto 1"></div>
+                    <div class="photo-item clickable-photo"><img src="galeri/foto2.jpg" alt="Foto 2"></div>
+                    <div class="photo-item clickable-photo"><img src="galeri/foto3.jpg" alt="Foto 3"></div>
+                    <div class="photo-item clickable-photo"><img src="galeri/foto4.jpg" alt="Foto 4"></div>
+                    <div class="photo-item clickable-photo"><img src="galeri/foto5.jpg" alt="Foto 5"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-green">
+            <div class="content-wrapper">
+                <div class="chapter-num" data-aos="fade-down">Bab Dua</div>
+                <h2 class="chapter-title" data-aos="fade-up">Little Adventures</h2>
+                <p class="desc" data-aos="fade-up">"Jejak langkah dan tempat-tempat seru yang pernah kita lewati."</p>
+                <div class="photo-collage" data-aos="zoom-in">
+                    <div class="photo-item clickable-photo"><img src="galeri/foto6.jpg" alt="Foto 6"></div>
+                    <div class="photo-item clickable-photo"><img src="galeri/foto7.jpg" alt="Foto 7"></div>
+                    <div class="photo-item clickable-photo"><img src="galeri/foto8.jpg" alt="Foto 8"></div>
+                    <div class="photo-item clickable-photo"><img src="galeri/foto9.jpg" alt="Foto 9"></div>
+                    <div class="photo-item clickable-photo"><img src="galeri/foto10.jpg" alt="Foto 10"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-cream">
+            <div class="content-wrapper">
+                <div class="chapter-num" data-aos="fade-down">Bab Tiga</div>
+                <h2 class="chapter-title" data-aos="fade-up">Candid &amp; Fun</h2>
+                <p class="desc" data-aos="fade-up">"Ekspresi paling jujur, lucu, dan apa adanya."</p>
+                <div class="photo-collage" data-aos="zoom-in">
+                    <div class="photo-item clickable-photo"><img src="galeri/foto11.jpg" alt="Foto 11"></div>
+                    <div class="photo-item clickable-photo"><img src="galeri/foto12.jpg" alt="Foto 12"></div>
+                    <div class="photo-item clickable-photo"><img src="galeri/foto13.jpg" alt="Foto 13"></div>
+                    <div class="photo-item clickable-photo"><img src="galeri/foto14.jpg" alt="Foto 14"></div>
+                    <div class="photo-item clickable-photo"><img src="galeri/foto15.jpg" alt="Foto 15"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-green">
+            <div class="content-wrapper">
+                <div class="chapter-num" data-aos="fade-down">Bab Empat</div>
+                <h2 class="chapter-title" data-aos="fade-up">Good Times</h2>
+                <p class="desc" data-aos="fade-up">"Hal-hal sederhana yang bikin hari terasa lebih berarti."</p>
+                <div class="photo-collage" data-aos="zoom-in">
+                    <div class="photo-item clickable-photo"><img src="galeri/foto16.jpg" alt="Foto 16"></div>
+                    <div class="photo-item clickable-photo"><img src="galeri/foto17.jpg" alt="Foto 17"></div>
+                    <div class="photo-item clickable-photo"><img src="galeri/foto18.jpg" alt="Foto 18"></div>
+                    <div class="photo-item clickable-photo"><img src="galeri/foto19.jpg" alt="Foto 19"></div>
+                    <div class="photo-item clickable-photo"><img src="galeri/foto20.jpg" alt="Foto 20"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-cream">
+            <div class="content-wrapper">
+                <div class="chapter-num" data-aos="fade-down">Bab Lima</div>
+                <h2 class="chapter-title" data-aos="fade-up">Favorite Frames</h2>
+                <p class="desc" data-aos="fade-up">"Potret-potret favorit yang selalu bikin tersenyum setiap dilihat."</p>
+                <div class="photo-collage" data-aos="zoom-in">
+                    <div class="photo-item clickable-photo"><img src="galeri/foto21.jpg" alt="Foto 21"></div>
+                    <div class="photo-item clickable-photo"><img src="galeri/foto22.jpg" alt="Foto 22"></div>
+                    <div class="photo-item clickable-photo"><img src="galeri/foto23.jpg" alt="Foto 23"></div>
+                    <div class="photo-item clickable-photo"><img src="galeri/foto24.jpg" alt="Foto 24"></div>
+                    <div class="photo-item clickable-photo"><img src="galeri/foto25.jpg" alt="Foto 25"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-green">
+            <div class="content-wrapper">
+                <div class="chapter-num" data-aos="fade-down">Bab Enam</div>
+                <h2 class="chapter-title" data-aos="fade-up">Happy Birthday, Flowee</h2>
+                <p class="desc" data-aos="fade-up">"Semoga tahun ini membawa lebih banyak tawa, ketenangan, dan mimpi yang terwujud."</p>
+                <div class="photo-collage" data-aos="zoom-in">
+                    <div class="photo-item clickable-photo"><img src="galeri/foto26.jpg" alt="Foto 26"></div>
+                    <div class="photo-item clickable-photo"><img src="galeri/foto27.jpg" alt="Foto 27"></div>
+                    <div class="photo-item clickable-photo"><img src="galeri/foto28.jpg" alt="Foto 28"></div>
+                    <div class="photo-item clickable-photo"><img src="galeri/foto29.jpg" alt="Foto 29"></div>
+                    <div class="photo-item clickable-photo"><img src="galeri/foto30.jpg" alt="Foto 30"></div>
+                </div>
+            </div>
+        </section>
+
+        <div class="footer">
+            <h2 style="font-family: 'Playfair Display', serif; font-size: 3rem; margin-bottom: 20px;">happy birthday!</h2>
+            <p style="margin-bottom: 30px; font-style: italic;">Ada satu hal lagi...</p>
+            <button class="btn-open-video" onclick="playVideo()">
+                Putar Video Spesial
+            </button>
+        </div>
+    </main>
+
+    <div id="video-modal" class="modal-overlay">
+        <div class="close-modal-btn" onclick="closeVideo()">&times;</div>
+
+        <div class="video-wrapper-stack">
+            <video id="myVideo" controls>
+                <source src="video/your-video.mp4" type="video/mp4">
+                Browser kamu tidak support video.
+            </video>
+
+            <button class="cute-close-btn" onclick="closeVideo()">
+                Tutup Video
+            </button>
+        </div>
+    </div>
+
+    <div id="photo-story-modal" class="modal-overlay" onclick="closePhotoStory(event)">
+        <div class="photo-story-content">
+            <div class="story-img-container">
+                <img id="story-img-placeholder" src="" alt="">
+            </div>
+            <div class="story-text-container">
+                <h3 class="story-title">Story Behind the Photo</h3>
+                <p id="story-desc-placeholder" class="story-desc">...</p>
+                <div class="close-text-btn" onclick="forceClosePhotoStory()">Tutup Cerita</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
