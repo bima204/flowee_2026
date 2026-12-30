@@ -79,6 +79,18 @@ function closeVideo() {
 
 // --- 6. DATABASE CERITA (30 FOTO) ---
 const photoCaptions = {
+    'IMG_3065.JPG': 'sweater kuning motif love ungu dipadu rok denim gini lucuuuu bangettt cayanggg, ditambah hamparan rumput hijau dan pohon rindang yang adem bikin suasananya tenang banget eheee lopp.',
+    'IMG_3163.jpg': 'baju garis-garis cokelat manis sama kerudung krem, duduk manis sambil mandangin buket bunga matahari—suasananya hangat bangettt, kalah cerah bunga mataharinya sama senyum sayang mweheh.',
+    'IMG_3204.jpg': 'ala-ala bobo manja di atas meja sebelah buket bunga wkwkw, baju garis cokelat lengan kremnya bikin kelihatan makin gemes dan cozy banget suasananya ehe.',
+    'IMG_3304.JPG': 'sweater kuning love-nya masih jadi favorittt! duduk santai di bawah langit cerah sambil makan es krim sama roti bakar pink, suasananya manis banget kayak senyumnya sayang.',
+    'IMG_3306.JPG': 'peace duluuu wkwkw! lihat deh kompaknya kita, pakai baju senada warna krem-kuning di suasana sore yang cerah, bahagia bangettt rasanya kalau lagi jajan bareng sayang.',
+    'IMG_3422.JPG': 'kemeja putih ruffle dengan saku hati pink ditambah kerudung pastel pink ini cantiknya kebangetan asliii! duduk di kafe berlampu kuning hangat gini suasananya berasa estetik bangettt lopp.',
+    'IMG_3495.JPG': 'gantian sang author nih pakai kemeja rame warna-warni di kafe estetik yang sama wkwkw, lagi salting berat gegara duduk di depan bidadari berbaju putih pink eheee.',
+    'IMG_3703.JPG': 'kerudung pink lembut pas masa-masa PPL-KKN nihhh! di tengah suasana sibuk dan capeknya ngajar, tetep aja cantiknya sayang nggak luntur sama sekali, bangga banget akuuu.',
+    'IMG_4241.JPG': 'jaket hitam garis putih siap menyantap ayam bakar wkwkw! suasana warung makan yang sederhana tapi selalu jadi tempat paling seru buat ngisi tenaga bareng sayang.',
+    'IMG_4247.JPG': 'liat deh ekspresi berbinar sayang ngeliat ayam bakar dan sambel berbentuk love, pakai sweater kuning love gini suasana makan barengnya jadi makin hangat dan lucu bangettt.',
+    'IMG_4256.JPG': 'wkwkwkw senyum sipit andalan kita berdua sambil pamer ayam bakar! baju jaket hitam ketemu sweater kuning krem, suasana makan malemnya penuh tawa banget asliii.',
+    'IMG_5169.JPG': 'pose paling rusuh tapi paling gemes bareng boneka husky kecil berlonceng emas! suasana santai penuh tawa gini yang selalu bikin kangen tiap hari mweheh, love you sayang.',
     'foto1.jpg': 'Cerita untuk foto 1 — tulis kenangan di balik foto ini.',
     'foto2.jpg': 'Cerita untuk foto 2 — tulis kenangan di balik foto ini.',
     'foto3.jpg': 'Cerita untuk foto 3 — tulis kenangan di balik foto ini.',
