@@ -53,6 +53,7 @@ body::before {
     text-align: center;
     background: linear-gradient(135deg, #FFF5F7 20%, #F4B6C2 70%, #F6D399 100%);
     -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
